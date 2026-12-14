@@ -31,6 +31,8 @@ What I learned:
 - How to combine JS frontend with PHP/Laravel backend
 - Creating proper Functional and Technical design documentation
 
+**Technologies:** Laravel, PHP, JavaScript, SQLite
+
 ### Money Doors
 I have no link because this was an internship project of which I am not sure I am allowed to make it public, but thought it was worth mentioning.<br>
 For this project we had to make a game to be played in classrooms that teaches kids how to handle money responsibly.
@@ -40,3 +42,14 @@ What I learned:
 - Godot, inside and out
 - Making a full transfer document with all of the details the next developer team will need
 - Different ways to optimise Godot scenes/code
+
+**Technologies:** Godot, GDscript
+
+### [And if you're looking for my styling skills:](https://github.com/1z-dev/Graphic-design-project)
+This is a fully static site meant to display my graphic design skills alone.
+What I learned:
+- Rules to accessibility
+- How and where to implement brand styles
+- client communication to reach a result they were happy with
+
+**Technologies:** HTML, CSS
